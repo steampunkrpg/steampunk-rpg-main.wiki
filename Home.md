@@ -1,7 +1,1 @@
-Welcome to the steampunk-rpg-main wiki!
-
-Hiroki has edited da message. Haroku was also there.
-
-Jared's testin up in this bitch
-
-Mike has confirmed that he is competent enough to make modifications. 
+Welcome to the steampunk-rpg-main wiki! This page will be updated frequently and will hold information about how the game is designed. It will also severe as a FAQ.
