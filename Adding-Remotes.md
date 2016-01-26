@@ -11,17 +11,18 @@ As a naming convention for the main repository, it may be easiest to call it 'ma
 
 To pull a branch you can do:
 
-'$ git pull origin master' for ***YOUR*** repository.
+`$ git pull origin master` for ***YOUR*** repository.
 
 
-'$ git pull nikit master' for *Nikit's* repository.
+`$ git pull nikit master` for *Nikit's* repository.
 
 
-'$ git pull origin bugfix' for the branch 'bugfix' in ***YOUR*** repository.
+`$ git pull origin bugfix` for the branch `bugfix` in ***YOUR*** repository.
 
 
-'$ git pull main master' to pull the main repository.
-If there are any conflicts, you should fix them accordingly. It is usually best to start with a clean repository (run git status and ensure that there is nothing in the staging area) for this so that if there are any conflicts, you can simply accept the version held by GitHub (so long as you have not committed any work after the merge).
+`$ git pull main master` to pull the main repository.
+
+If there are any conflicts, you should fix them accordingly. It is usually best to start with a clean repository (run git status and ensure that there is nothing in the staging area) for this so that if there are any conflicts, you can simply accept the version held by GitHub (so long as you have not committed any work after the merge). One thing you can do to help mitigate any damage is to start with a clean repository and then make a new branch. Pull into the new branch and pull there.
 
 
 ***NOTE:*** I do not know how the GitHub application is affected by this. Please make sure that you are the only one with write access to your own repos so that no one else can accidentally write to it. Furthermore, always make sure that you are pushing to your own repository. 'git status' is your friend.
