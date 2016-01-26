@@ -30,6 +30,7 @@ If there are any conflicts, you should fix them accordingly. It is usually best 
 Here is everyone's repository links for quick access (in no alphabetical order by username):
 * Mike: 'https://github.com/alquist2/steampunk-rpg-main'
 * Chris: 'https://github.com/CMakepeace/steampunk-rpg-main'
+* Caleb: 'https://github.com/crunderwood/steampunk-rpg-main'
 * Nikit: 'https://github.com/Nefari0uss/steampunk-rpg'
 * Jared: 'https://github.com/nulray/steampunk-rpg-main'
 * Hiroki: 'https://github.com/thehbomb34/steampunk-rpg-main'
