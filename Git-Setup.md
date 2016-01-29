@@ -1,3 +1,5 @@
+If you still have code to push in your fork that has to be merged, push it out and let me know. Once it's merged, you can follow the rest of this instruction set.
+
 If you have no code to push then delete your GitHub fork under settings. Then you can delete your cloned version with
 
 `$ rm -rf cloned-directory`
