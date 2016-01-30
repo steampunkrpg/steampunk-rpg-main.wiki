@@ -32,13 +32,16 @@ This will create a new branch and then switch to it. To switch back to master or
 
 You should NEVER push directly to master. Push to your own branch, then merge on the merge branch when you have work that's ready. Check the project and make sure that it is bug free. Then merge on to master. You can push to your branch with the following commands:
 
+`$git checkout your-branch-name`
+`$git add *`
+`$git commit -a`
 `$git push origin your-branch-name`
 
 To merge your work:
 
-`$git checkout -b merge origin/merge` (first time, subsequent times just needs `$git checkout merge`
+`$git checkout -b merge merge` (first time, subsequent times just needs `$git checkout merge`
 
-`$git merge branch-name`
+`$git merge your-branch-name`
 
 Fix any merge conflicts. Make sure that everything works properly. 
 
