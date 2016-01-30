@@ -21,9 +21,6 @@ You should see something like this:
 
 `* master`
 
-`  merge`
-
-`  nikit`
 
 The star indicates that you are on master. Before you make a new branch you should generally be on master with a clean repo which can be checked with `$git status`. Everyone should make a new branch for their own work with the following command:
 
