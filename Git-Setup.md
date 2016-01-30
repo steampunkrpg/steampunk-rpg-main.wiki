@@ -36,7 +36,7 @@ You should NEVER push directly to master. Push to your own branch, then merge on
 
 To merge your work:
 
-'$git checkout merge`
+`$git checkout -b merge origin/merge` (first time, subsequent times just needs `$git checkout merge`
 
 `$git merge branch-name`
 
