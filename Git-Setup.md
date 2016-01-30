@@ -36,7 +36,7 @@ You should NEVER push directly to master. Push to your own branch, then merge on
 
 `$git add *`
 
-`$git commit -a`
+`$git commit`
 
 `$git push origin your-branch-name`
 
